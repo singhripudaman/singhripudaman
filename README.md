@@ -40,4 +40,4 @@ I build cloud-native systems, backend services, and product-facing tooling that 
 
 - LinkedIn: https://www.linkedin.com/in/singh-ripudaman
 - GitHub: https://github.com/singhripudaman
-- Email: ripudamans@mun.ca
+- Email: rips2001@gmail.com
